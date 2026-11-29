@@ -33,6 +33,6 @@ rusqlite = { version = "0.41", features = ["bundled"] }
 fastembed = { version = "5.17.2", features = ["image-models"] }
 ignore = "0.4.26"
 image = "0.25"
-indicatif = "0.17"
+indicatif = "0.18"
 usearch = "2"
 dirs = "6.0.0"
