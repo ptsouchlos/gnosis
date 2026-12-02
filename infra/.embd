@@ -1,6 +1,6 @@
 [metadata]
 remote = "https://github.com/ptsouchlos/infra"
-commit_hash = "bdcce88a3f241b4b67a5abfa49ab6526886fcbf3"
+commit_hash = "cbf434c214f3db03a07e200fb59d5d1c5b6e536a"
 allow_untracked = true
 include = [
     "just/**",
@@ -8,7 +8,7 @@ include = [
 ]
 
 [metadata.tracking]
-tag = "v1.11.2"
+tag = "v1.11.3"
 
 [files]
 "just/shells.just" = "sha256:ca031066da941b192b18859a4c8ebda1ecfe91ff14f57fe31489c6e83cb3bfa7"
