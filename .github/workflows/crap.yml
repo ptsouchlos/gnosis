@@ -1,8 +1,8 @@
 name: CRAP
 
+# Pull requests only: the report compares a PR with its base commit, so a run on main has nothing
+# to compare with.
 on:
-  push:
-    branches: [main]
   pull_request:
 
 permissions:
