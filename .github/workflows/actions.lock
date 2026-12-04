@@ -5,14 +5,14 @@ version: 'v0.0.3'
 workflows:
     '.github/workflows/ci.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ptsouchlos/infra@v1.11.3'
+        - 'ptsouchlos/infra@v1.14.0'
     '.github/workflows/crap.yml': []
     '.github/workflows/infra-update.yml': []
     '.github/workflows/release.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/create-github-app-token@v3.4.0'
         - 'ptsouchlos/infra@v1'
-        - 'ptsouchlos/infra@v1.11.3'
+        - 'ptsouchlos/infra@v1.14.0'
     '.github/workflows/rust-advisories.yml': []
     '.github/workflows/verify-lockfile.yml':
         - 'actions/checkout@v7.0.1'
@@ -39,21 +39,21 @@ dependencies:
         repo_id: 258510356
         uses:
             - 'extractions/setup-crate@0551596312d4008a6dfbc4d3c38fa20eaef46d2d'
+    'kunobi-ninja/kache-action@v1':
+        ref: 'v1'
+        commit: 'sha1-061011817fd04b0e460f79d6bb3c115b1fc8f029'
+        owner_id: 227648351
+        repo_id: 1159487598
     'ptsouchlos/infra@v1':
         ref: 'v1'
         commit: 'sha1-3a9101079fe67a0bfe77c220f3ffbe20c55a7d96'
         owner_id: 6591180
         repo_id: 1270714317
-    'ptsouchlos/infra@v1.11.3':
-        ref: 'v1.11.3'
-        commit: 'sha1-cbf434c214f3db03a07e200fb59d5d1c5b6e536a'
+    'ptsouchlos/infra@v1.14.0':
+        ref: 'v1.14.0'
+        commit: 'sha1-5534f78a5c4eea3a9436e6f2eff19b654ef3e50c'
         owner_id: 6591180
         repo_id: 1270714317
         uses:
             - 'extractions/setup-just@v4.0.0'
-            - 'swatinem/rust-cache@v2.9.3'
-    'swatinem/rust-cache@v2.9.3':
-        ref: 'v2.9.3'
-        commit: 'sha1-d1527c8f67ef9af357290475d4af4b0fab8f12e0'
-        owner_id: 580492
-        repo_id: 298565987
+            - 'kunobi-ninja/kache-action@v1'
